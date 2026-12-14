@@ -34,7 +34,7 @@ class Abhikalp:
     ]
 
     highlights = {
-        "🌍 Hackathon" : "2nd Globally — UKG Innovation Hackathon (1000+ teams, w/ Tesla)",
+        "🌍 Hackathon" : "2nd Globally — UKG x Tesla Innovation Hackathon (1000+ teams, w/ Tesla)",
         "💰 Impact"    : "Mitigated $60M financial risk via production AI system (~2 weeks)",
         "📄 Research"  : "IEEE Published — ESIC 2024 International Conference",
         "🏅 Awards"    : "UKG Celebrate U (Bronze) ×2  |  NXP Cheers for Peers ×2",
